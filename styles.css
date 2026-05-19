@@ -1,0 +1,95 @@
+:root {
+    --bg: #fff8e1;
+    --surface: #fffdf4;
+    --text: #4a3d00;
+    --muted: #7f6710;
+    --primary: #d39e00;
+    --accent: #ffd54f;
+    --border: rgba(211, 158, 0, 0.18);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background: linear-gradient(180deg, #fff8e1 0%, var(--bg) 100%);
+}
+
+header {
+    background: linear-gradient(135deg, #d39e00, #ffca28);
+    color: #ffffff;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    letter-spacing: 0.06em;
+}
+
+header p {
+    margin: 1rem auto 0;
+    max-width: 38rem;
+    color: #fff7d8;
+    font-size: 1rem;
+}
+
+.container {
+    width: min(1080px, calc(100% - 2rem));
+    margin: 0 auto;
+    padding: 2rem 0 3rem;
+}
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 2rem;
+    box-shadow: 0 20px 45px rgba(183, 138, 0, 0.15);
+    margin-bottom: 1.75rem;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #b37400;
+    font-size: clamp(1.55rem, 2vw, 2rem);
+}
+
+.card p {
+    color: var(--muted);
+    margin: 1rem 0 1.5rem;
+    white-space: pre-wrap;
+}
+
+.card figure {
+    margin: 1rem 0 0;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.card figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    color: var(--muted);
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.95rem;
+    padding-bottom: 2rem;
+}
